@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Paneer Butter Masala",
+    "cuisine": "Indian",
+    "main_ingredient": "Paneer",
+    "prep_time_min": 35,
+    "category": "Vegetarian main course",
+    "ingredients": ["Paneer", "tomato puree", "butter", "cream", "cashew paste"],
+    "calories": 420,
+    "protein_g": 14,
+    "diet_type": "Vegetarian",
+    "chef_note": "Cashew paste improves texture significantly when blended before tomato reduction.",
+    "chef": "Chef Arjun Mehta"
+  },
+  {
+    "id": 2,
+    "name": "Chicken Biryani",
+    "cuisine": "Indian",
+    "main_ingredient": "Chicken",
+    "prep_time_min": 60,
+    "category": "Non-vegetarian rice dish",
+    "ingredients": ["Basmati rice", "chicken", "yogurt", "saffron", "fried onion"],
+    "calories": 550,
+    "protein_g": 24,
+    "diet_type": "High Protein",
+    "chef_note": "",
+    "chef": ""
+  },
+  {
+    "id": 3,
+    "name": "Vegetable Lasagna",
+    "cuisine": "Italian",
+    "main_ingredient": "Mixed Vegetables",
+    "prep_time_min": 50,
+    "category": "Baked layered dish",
+    "ingredients": ["Lasagna sheets", "zucchini", "cheese", "tomato sauce"],
+    "calories": 390,
+    "protein_g": 12,
+    "diet_type": "Vegetarian",
+    "chef_note": "Layer moisture must be controlled to avoid structural collapse.",
+    "chef": "Chef Sofia Romano"
+  },
+  {
+    "id": 4,
+    "name": "Miso Ramen",
+    "cuisine": "Japanese",
+    "main_ingredient": "Noodles",
+    "prep_time_min": 45,
+    "category": "Soup-based meal",
+    "ingredients": ["Ramen noodles", "miso paste", "mushrooms", "spring onion"],
+    "calories": 310,
+    "protein_g": 10,
+    "diet_type": "Vegan Optional",
+    "chef_note": "Broth depth improves if mushrooms are sauteed before adding stock.",
+    "chef": "Chef Lina Park"
+  }
+]

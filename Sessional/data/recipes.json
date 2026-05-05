@@ -1,0 +1,95 @@
+{
+  "brief": {
+    "title": "Artificial Recipe Retrieval Report (Agentic RAG)",
+    "lab": "AI Food Innovation Lab",
+    "date": "2026-03-26",
+    "indexed_entries": 150,
+    "cuisines": ["Indian", "Mediterranean", "East Asian"],
+    "preprocessing": [
+      "ingredient synonym identification",
+      "cooking method normalization",
+      "duplicate variant handling"
+    ]
+  },
+  "recipes": [
+    {
+      "name": "Paneer Butter Masala",
+      "cuisine": "Indian",
+      "main_ingredient": "Paneer",
+      "preparation_time_min": 35,
+      "category": "Vegetarian main course",
+      "ingredients": ["Paneer", "tomato puree", "butter", "cream", "cashew paste"],
+      "nutrition": {
+        "calories_kcal": 420,
+        "protein_g": 14,
+        "diet_type": "Vegetarian"
+      },
+      "chef_note": {
+        "chef_name": "Chef Arjun Mehta",
+        "experience_years": 12,
+        "observation": "Cashew paste improves texture significantly when blended before tomato reduction."
+      }
+    },
+    {
+      "name": "Chicken Biryani",
+      "cuisine": "Indian",
+      "main_ingredient": "Chicken",
+      "preparation_time_min": 60,
+      "category": "Non-vegetarian rice dish",
+      "ingredients": ["Basmati rice", "chicken", "yogurt", "saffron", "fried onion"],
+      "nutrition": {
+        "calories_kcal": 550,
+        "protein_g": 24,
+        "diet_type": "High Protein"
+      },
+      "chef_note": {
+        "chef_name": "N/A",
+        "experience_years": 0,
+        "observation": "N/A"
+      }
+    },
+    {
+      "name": "Vegetable Lasagna",
+      "cuisine": "Italian",
+      "main_ingredient": "Mixed Vegetables",
+      "preparation_time_min": 50,
+      "category": "Baked layered dish",
+      "ingredients": ["Lasagna sheets", "zucchini", "cheese", "tomato sauce"],
+      "nutrition": {
+        "calories_kcal": 390,
+        "protein_g": 12,
+        "diet_type": "Vegetarian"
+      },
+      "chef_note": {
+        "chef_name": "Chef Sofia Romano",
+        "experience_years": 15,
+        "observation": "Layer moisture must be controlled to avoid structural collapse."
+      }
+    },
+    {
+      "name": "Miso Ramen",
+      "cuisine": "Japanese",
+      "main_ingredient": "Noodles",
+      "preparation_time_min": 45,
+      "category": "Soup-based meal",
+      "ingredients": ["Ramen noodles", "miso paste", "mushrooms", "spring onion"],
+      "nutrition": {
+        "calories_kcal": 310,
+        "protein_g": 10,
+        "diet_type": "Vegan Optional"
+      },
+      "chef_note": {
+        "chef_name": "Chef Lina Park",
+        "experience_years": 9,
+        "observation": "Broth depth improves if mushrooms are sauteed before adding stock."
+      }
+    }
+  ],
+  "queries": [
+    "Which recipe has the highest protein content?",
+    "What ingredient improves texture in Paneer Butter Masala according to chef notes?",
+    "Which dish requires the longest preparation time?",
+    "Identify all vegetarian recipes from the dataset.",
+    "Which recipe can be modified into a vegan option?"
+  ]
+}
